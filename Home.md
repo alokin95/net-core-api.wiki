@@ -1,4 +1,3 @@
-
 ***
 
 ## Description
@@ -31,3 +30,5 @@ Every command and query are written as interfaces so the developer can easily sw
   Email is being sent after the creation of the new user (although email credentials are not set due to the public repository).
 Global exception handler that is catching the exceptions and sending the users a nicer error message.
 
+# Database
+![db diagram](https://github.com/alokin95/net-core-api/blob/master/dbdiagram.png)
