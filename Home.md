@@ -29,3 +29,5 @@ Every command and query are written as interfaces so the developer can easily sw
   Every entity GET method is searchable.
   Every GET ALL method is returning a paged response which allows the user to manipulate the desired results (how many items per page, total count, etc...)
   Email is being sent after the creation of the new user (although email credentials are not set due to the public repository).
+Global exception handler that is catching the exceptions and sending the users a nicer error message.
+
