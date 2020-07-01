@@ -1,0 +1,31 @@
+
+***
+
+## Description
+This project is simulating a Property Management System (PMS) API. The system allows the Hotel managers to update the existing hotels, add new ones, add rooms to a hotel, add specific amenities to both rooms and hotels, and add an existing hotel to the chain of hotels.
+
+The API platform is using the CQRS principle which allows the scalability, fast and precise error handling, and easy implementation to other platforms.
+
+Every command and query are written as interfaces so the developer can easily switch different implementation without breaking the existing codebase.
+
+### Packages used:
+* EntityFramework  - https://docs.microsoft.com/en-us/ef/
+* FluentValidation - https://fluentvalidation.net/
+* AutoMapper       - https://automapper.org/
+* Newtonsoft       - https://www.newtonsoft.com/json
+
+## Architecture
+* **Domain class library** - Holds all the entities that are related to the business logic of the application.
+* **DataAccess** - EntityFramework implementation of the domain entities. Code-first approach when creating a database.
+* **Application** - Contains application use-cases. Every application action (use-case) is an interface that needs to be implemented.
+* **Implementation** - Implements all the interfaces from the Application using Entity Framework.
+* **API** - API application that is injecting the implemented actions using service container and dependency injection.
+
+## Information
+Created DTO classes for client<->server transfer. 
+Automapper profiles.
+Logging every application action to the database (logs can be searched).
+Server-side validation of every entity and every use case using FluentValidation.
+Every entity GET method is searchable.
+Every GET ALL method is returning a paged response which allows the user to manipulate the desired results (how many items per page, total count, etc...)
+Email is being sent after the creation of the new user (although email credentials are not sent due to the public repository).
