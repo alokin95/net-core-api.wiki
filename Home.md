@@ -21,9 +21,12 @@ Every command and query are written as interfaces so the developer can easily sw
 * **API** - API application that is injecting the implemented actions using service container and dependency injection.
 
 ## Information
-  Every relation between domain entities (many to one, one to one, many to many)
+  Every relation between domain entities (many to one, one to one, many to many).
+
   Created DTO classes for client <---> server transfer. 
+
   Automapper profiles (with nested mapping).
+
   Logging every application action to the database (logs can be searched).
   Server-side validation of every entity and every use case using FluentValidation. Validating on every POST/PATCH/PUT request.
   Every entity GET method is searchable.
