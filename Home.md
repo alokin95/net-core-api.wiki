@@ -28,10 +28,14 @@ Every command and query are written as interfaces so the developer can easily sw
   Automapper profiles (with nested mapping).
 
   Logging every application action to the database (logs can be searched).
+
   Server-side validation of every entity and every use case using FluentValidation. Validating on every POST/PATCH/PUT request.
   Every entity GET method is searchable.
+
   Every GET ALL method is returning a paged response which allows the user to manipulate the desired results (how many items per page, total count, etc...)
+
   Email is being sent after the creation of the new user (although email credentials are not set due to the public repository).
+
 Global exception handler that is catching the exceptions and sending the users a nicer error message.
 
 # Database
