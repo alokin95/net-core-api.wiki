@@ -32,7 +32,7 @@ Every command and query are written as interfaces so the developer can easily sw
   Server-side validation of every entity and every use case using FluentValidation. Validating on every POST/PATCH/PUT request.
   Every entity GET method is searchable.
 
-  Every GET ALL method is returning a paged response which allows the user to manipulate the desired results (how many items per page, total count, etc...)
+  Every GET ALL method is returning a paged response which allows the user to manipulate the desired results, and see the info about the returned data (how many items per page, total count, etc...). This was achieved using an extension method to generate a Paged response object in order for the code to be DRY.
 
   Email is being sent after the creation of the new user (although email credentials are not set due to the public repository).
 
